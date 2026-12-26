@@ -7,7 +7,7 @@ org 100h
 ROWS        equ 15
 COLS        equ 21
 GRID_SIZE   equ ROWS * COLS
-TIME_LIMIT  equ 280          ; 80 seconds countdown
+TIME_LIMIT  equ 280          ; 280 seconds countdown
 
 ; Keyboard scan codes (AH from INT 16h)
 KEY_UP      equ 48h
